@@ -1,0 +1,6 @@
+/home/mcw/Saran/CMakePractice/assignment-28-12-2026/cmake-student-app/build-debug/CMakeFiles/calc_app.dir
+/home/mcw/Saran/CMakePractice/assignment-28-12-2026/cmake-student-app/build-debug/CMakeFiles/edit_cache.dir
+/home/mcw/Saran/CMakePractice/assignment-28-12-2026/cmake-student-app/build-debug/CMakeFiles/rebuild_cache.dir
+/home/mcw/Saran/CMakePractice/assignment-28-12-2026/cmake-student-app/build-debug/lib/CMakeFiles/calc_lib.dir
+/home/mcw/Saran/CMakePractice/assignment-28-12-2026/cmake-student-app/build-debug/lib/CMakeFiles/edit_cache.dir
+/home/mcw/Saran/CMakePractice/assignment-28-12-2026/cmake-student-app/build-debug/lib/CMakeFiles/rebuild_cache.dir

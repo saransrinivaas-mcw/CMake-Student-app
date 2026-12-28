@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/mcw/Saran/CMakePractice/assignment-28-12-2026/cmake-student-app/build/cmake_install.cmake",
+		"/home/mcw/Saran/CMakePractice/assignment-28-12-2026/cmake-student-app/build/lib/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
